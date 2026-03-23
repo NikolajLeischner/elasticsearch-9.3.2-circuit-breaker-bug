@@ -1,0 +1,425 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "bool": {
+                "minimum_should_match": 1,
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "span_near": {
+                            "clauses": [
+                              {
+                                "span_term": {
+                                  "plain_text_std": "REDACTED"
+                                }
+                              },
+                              {
+                                "span_or": {
+                                  "clauses": [
+                                    {
+                                      "span_multi": {
+                                        "match": {
+                                          "wildcard": {
+                                            "plain_text_std": {
+                                              "rewrite": "top_terms_1024",
+                                              "value": "tv*"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "plain_text_std": "television"
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "plain_text_std": "plus"
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "plain_text_std": "+"
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "in_order": false,
+                            "slop": 5
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match": {
+                                        "plain_text_std": {
+                                          "query": "recipe"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "Big Apple"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "should": [
+                        {
+                          "match_phrase": {
+                            "plain_text_std": {
+                              "query": "Apple+"
+                            }
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "plain_text_std": {
+                              "query": "AppleTV+"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "span_near": {
+                            "clauses": [
+                              {
+                                "span_term": {
+                                  "headline_std": "REDACTED"
+                                }
+                              },
+                              {
+                                "span_or": {
+                                  "clauses": [
+                                    {
+                                      "span_multi": {
+                                        "match": {
+                                          "wildcard": {
+                                            "headline_std": {
+                                              "rewrite": "top_terms_1024",
+                                              "value": "tv*"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "headline_std": "television"
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "headline_std": "plus"
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "headline_std": "+"
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "in_order": false,
+                            "slop": 5
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match": {
+                                        "headline_std": {
+                                          "query": "recipe"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "Big Apple"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "should": [
+                        {
+                          "match_phrase": {
+                            "headline_std": {
+                              "query": "Apple+"
+                            }
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "headline_std": {
+                              "query": "AppleTV+"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "span_near": {
+                            "clauses": [
+                              {
+                                "span_term": {
+                                  "plain_text_cjk": "REDACTED"
+                                }
+                              },
+                              {
+                                "span_or": {
+                                  "clauses": [
+                                    {
+                                      "span_multi": {
+                                        "match": {
+                                          "wildcard": {
+                                            "plain_text_cjk": {
+                                              "rewrite": "top_terms_1024",
+                                              "value": "tv*"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "plain_text_cjk": "television"
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "plain_text_cjk": "plus"
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "plain_text_cjk": "uuuplusuuu"
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "in_order": false,
+                            "slop": 5
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match": {
+                                        "plain_text_cjk": {
+                                          "query": "recipe"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "Big Apple"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "should": [
+                        {
+                          "match_phrase": {
+                            "plain_text_cjk": {
+                              "query": "AppleUUUplusUUU"
+                            }
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "plain_text_cjk": {
+                              "query": "AppleTVUUUplusUUU"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "span_near": {
+                            "clauses": [
+                              {
+                                "span_term": {
+                                  "headline_cjk": "REDACTED"
+                                }
+                              },
+                              {
+                                "span_or": {
+                                  "clauses": [
+                                    {
+                                      "span_multi": {
+                                        "match": {
+                                          "wildcard": {
+                                            "headline_cjk": {
+                                              "rewrite": "top_terms_1024",
+                                              "value": "tv*"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "headline_cjk": "television"
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "headline_cjk": "plus"
+                                      }
+                                    },
+                                    {
+                                      "span_term": {
+                                        "headline_cjk": "uuuplusuuu"
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "in_order": false,
+                            "slop": 5
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match": {
+                                        "headline_cjk": {
+                                          "query": "recipe"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "Big Apple"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "should": [
+                        {
+                          "match_phrase": {
+                            "headline_cjk": {
+                              "query": "AppleUUUplusUUU"
+                            }
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "headline_cjk": {
+                              "query": "AppleTVUUUplusUUU"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "country": [
+                                  "GB"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "shape_id": 15197,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

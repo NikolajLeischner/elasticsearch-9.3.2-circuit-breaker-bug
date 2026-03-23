@@ -1,0 +1,65 @@
+{
+  "search_term": {
+    "user": "kuno1",
+    "enabled": true,
+    "name": "",
+    "query": {
+      "bool": {
+        "must": [
+          {
+            "bool": {
+              "minimum_should_match": 1,
+              "should": [
+                {
+                  "bool": {
+                    "must": [
+                      {
+                        "match": {
+                          "plain_text_std": {
+                            "query": "gas"
+                          }
+                        }
+                      },
+                      {
+                        "exists": {
+                          "field": "plain_text_std"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "bool": {
+                    "must": [
+                      {
+                        "match": {
+                          "plain_text_cjk": {
+                            "query": "gas"
+                          }
+                        }
+                      },
+                      {
+                        "exists": {
+                          "field": "plain_text_cjk"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "bool": {
+              "should": []
+            }
+          }
+        ]
+      }
+    },
+    "target_system": "INBOX",
+    "shape_id": 11599,
+    "is_relevant": true,
+    "relevance_control_required": false
+  }
+}

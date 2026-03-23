@@ -1,0 +1,341 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "bool": {
+                "minimum_should_match": 1,
+                "should": [
+                  {
+                    "bool": {
+                      "should": [
+                        {
+                          "match": {
+                            "plain_text_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "plain_text_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "plain_text_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "plain_text_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "plain_text_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "plain_text_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "span_near": {
+                            "clauses": [
+                              {
+                                "span_multi": {
+                                  "match": {
+                                    "wildcard": {
+                                      "plain_text_std": {
+                                        "rewrite": "top_terms_1024",
+                                        "value": "REDACTED*"
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "span_term": {
+                                  "plain_text_std": "REDACTED"
+                                }
+                              }
+                            ],
+                            "in_order": false,
+                            "slop": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "should": [
+                        {
+                          "match": {
+                            "headline_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "headline_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "headline_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "headline_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "headline_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "headline_std": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "span_near": {
+                            "clauses": [
+                              {
+                                "span_multi": {
+                                  "match": {
+                                    "wildcard": {
+                                      "headline_std": {
+                                        "rewrite": "top_terms_1024",
+                                        "value": "REDACTED*"
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "span_term": {
+                                  "headline_std": "bank"
+                                }
+                              }
+                            ],
+                            "in_order": false,
+                            "slop": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "should": [
+                        {
+                          "match": {
+                            "plain_text_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "plain_text_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "plain_text_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "plain_text_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "plain_text_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "plain_text_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "span_near": {
+                            "clauses": [
+                              {
+                                "span_multi": {
+                                  "match": {
+                                    "wildcard": {
+                                      "plain_text_cjk": {
+                                        "rewrite": "top_terms_1024",
+                                        "value": "REDACTED*"
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "span_term": {
+                                  "plain_text_cjk": "bank"
+                                }
+                              }
+                            ],
+                            "in_order": false,
+                            "slop": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "should": [
+                        {
+                          "match": {
+                            "headline_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "headline_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "headline_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "headline_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match": {
+                            "headline_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "match_phrase": {
+                            "headline_cjk": {
+                              "query": "REDACTED"
+                            }
+                          }
+                        },
+                        {
+                          "span_near": {
+                            "clauses": [
+                              {
+                                "span_multi": {
+                                  "match": {
+                                    "wildcard": {
+                                      "headline_cjk": {
+                                        "rewrite": "top_terms_1024",
+                                        "value": "REDACTED*"
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              {
+                                "span_term": {
+                                  "headline_cjk": "bank"
+                                }
+                              }
+                            ],
+                            "in_order": false,
+                            "slop": 1
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "media.form": [
+                                  "PRINT"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "shape_id": 11638,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

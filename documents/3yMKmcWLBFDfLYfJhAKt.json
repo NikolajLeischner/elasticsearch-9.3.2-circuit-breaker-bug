@@ -1,0 +1,2385 @@
+{
+  "search_term": {
+    "user": "kuno1",
+    "enabled": true,
+    "name": "",
+    "query": {
+      "bool": {
+        "must": [
+          {
+            "bool": {
+              "minimum_should_match": 1,
+              "should": [
+                {
+                  "bool": {
+                    "must": [
+                      {
+                        "span_near": {
+                          "clauses": [
+                            {
+                              "span_or": {
+                                "clauses": [
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "REDACTED"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "REDACTED"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "deutsches"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "aktieninstitut"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "eigenkapitalforum"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "tag"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "der"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "aktie"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "ifs"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "investment"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "fund"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "services"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "xetra-gold"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "gff"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "summit"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "etf-forum"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "scale"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "aktienkultur"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "hqlax"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "regtek"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "solutions"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "reg.tek"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "ipo"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "börsengang"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "initial"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "coin"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "offering"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "ico"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "central"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "counterparty"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "ccp"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "gegenpartei"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "clearing"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "sustainable"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "finance"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "governance"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "kodex"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "cum-ex"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "gaia-x"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "risk"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "reporting"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "esg"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "thematic"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "indices"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "consolidated"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "tape"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "central"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "securities"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "depository"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "zentralverwahrer"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "icsd"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "hochfrequenzhandel"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "hochfrequenzhändler"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "fondcenter"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "fundsdlt"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "etf"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "exchange"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "traded"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "funds"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "neobroker"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "stimmrechtsverwalter"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "stimmrechtsverwaltern"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "forge"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "europe"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "euroctp"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "clearstream"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "securities"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "services"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "clearstream"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "fund"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "services"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "spac"
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "span_or": {
+                                "clauses": [
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "deutsche"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "börse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "deutschen"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "börse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "deutscher"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "börse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "deutsche"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "boerse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "deutscheboerse"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "deutschenboerse"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "deutscherboerse"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "deutsche"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "borse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "börse"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "frankfurt"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "xetra"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "institutional"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "shareholder"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "services"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "iss"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "eurex"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "stoxx"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "clearstream"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "european"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "energy"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "exchange"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "eex"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "nodal"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "exchange"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "pxe"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "epex"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "spot"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "ecc"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "tradegate"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "luxcsd"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "qontigo"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "REDACTED"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "venture"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "network"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "db1"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "360t"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "bombay"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "stock"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "exchange"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "ceinex"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "fwb"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "frankfurter"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "wertpapierbörse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "quantitative"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "brokers"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_std": "dax"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "frankfurter"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_std": "börse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "in_order": false,
+                          "slop": 50
+                        }
+                      },
+                      {
+                        "bool": {
+                          "must_not": [
+                            {
+                              "bool": {
+                                "should": [
+                                  {
+                                    "bool": {
+                                      "should": [
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "WOCHENVORSCHAU:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "dpa-AFX-Überblick:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "AKTIEN IM FOKUS"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Börse Frankfurt-News:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Wichtige Kursbewegungen:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "AKTIE IM FOKUS:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "ROUNDUP/Aktien Frankfurt"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Markets Wrap"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Aktien Europa:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "ANALYSE TECHNIQUE:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Marché:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "WDH*"
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "DAX-FLASH:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "dgap*"
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "analyse-flash"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Aktien frankfurt"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "OTS"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "Brief-*"
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "Firmen-blick*"
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Update"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "RPT-BREAKINGVIEWS*"
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Fokus"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "EQS-Adhoc"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "EQS-News"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "markets*"
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "ROUNDUP*"
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "KALENDER*"
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Italy - Factors"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "deutsche anleihen"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Hintergrund"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Gymnasium"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Elternprotest"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "match_phrase": {
+                                      "plain_text_std": {
+                                        "query": "Clearstream Energy Services"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "match_phrase": {
+                                      "plain_text_std": {
+                                        "query": "Jacob Aarup-Andersen"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "match_phrase": {
+                                      "plain_text_std": {
+                                        "query": "Artikel wurde automatisch erstellt."
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "bool": {
+                    "must": [
+                      {
+                        "span_near": {
+                          "clauses": [
+                            {
+                              "span_or": {
+                                "clauses": [
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "REDACTED"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "REDACTED"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "deutsches"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "aktieninstitut"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "eigenkapitalforum"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "tag"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "der"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "aktie"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "ifs"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "investment"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "fund"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "services"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "xetrauuuminusuuugold"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "gff"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "summit"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "etfuuuminusuuuforum"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "scale"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "aktienkultur"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "hqlax"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "regtek"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "solutions"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "reg.tek"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "ipo"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "börsengang"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "initial"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "coin"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "offering"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "ico"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "central"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "counterparty"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "ccp"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "gegenpartei"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "clearing"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "sustainable"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "finance"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "governance"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "kodex"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "cumuuuminusuuuex"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "gaiauuuminusuuux"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "risk"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "reporting"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "esg"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "thematic"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "indices"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "consolidated"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "tape"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "central"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "securities"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "depository"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "zentralverwahrer"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "icsd"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "hochfrequenzhandel"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "hochfrequenzhändler"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "fondcenter"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "fundsdlt"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "etf"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "exchange"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "traded"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "funds"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "neobroker"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "stimmrechtsverwalter"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "stimmrechtsverwaltern"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "forge"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "europe"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "euroctp"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "clearstream"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "securities"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "services"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "clearstream"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "fund"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "services"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "spac"
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "span_or": {
+                                "clauses": [
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "deutsche"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "börse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "deutschen"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "börse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "deutscher"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "börse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "deutsche"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "boerse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "deutscheboerse"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "deutschenboerse"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "deutscherboerse"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "deutsche"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "borse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "börse"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "frankfurt"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "xetra"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "institutional"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "shareholder"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "services"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "iss"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "eurex"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "stoxx"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "clearstream"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "european"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "energy"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "exchange"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "eex"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "nodal"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "exchange"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "pxe"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "epex"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "spot"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "ecc"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "tradegate"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "luxcsd"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "qontigo"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "REDACTED"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "venture"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "network"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "db1"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "360t"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "bombay"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "stock"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "exchange"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "ceinex"
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "fwb"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "frankfurter"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "wertpapierbörse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "quantitative"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "brokers"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  },
+                                  {
+                                    "span_term": {
+                                      "plain_text_cjk": "dax"
+                                    }
+                                  },
+                                  {
+                                    "span_near": {
+                                      "clauses": [
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "frankfurter"
+                                          }
+                                        },
+                                        {
+                                          "span_term": {
+                                            "plain_text_cjk": "börse"
+                                          }
+                                        }
+                                      ],
+                                      "in_order": false,
+                                      "slop": 0
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "in_order": false,
+                          "slop": 50
+                        }
+                      },
+                      {
+                        "bool": {
+                          "must_not": [
+                            {
+                              "bool": {
+                                "should": [
+                                  {
+                                    "bool": {
+                                      "should": [
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "WOCHENVORSCHAU:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "dpaUUUminusUUUAFXUUUminusUUUÜberblick:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "AKTIEN IM FOKUS"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Börse FrankfurtUUUminusUUUNews:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Wichtige Kursbewegungen:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "AKTIE IM FOKUS:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "ROUNDUP/Aktien Frankfurt"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Markets Wrap"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Aktien Europa:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "ANALYSE TECHNIQUE:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Marché:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "WDH*"
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "DAXUUUminusUUUFLASH:"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "dgap*"
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "analyseUUUminusUUUflash"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Aktien frankfurt"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "OTS"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "BriefUUUminusUUU*"
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "FirmenUUUminusUUUblick*"
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Update"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "RPTUUUminusUUUBREAKINGVIEWS*"
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Fokus"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "EQSUUUminusUUUAdhoc"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "EQSUUUminusUUUNews"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "markets*"
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "ROUNDUP*"
+                                          }
+                                        },
+                                        {
+                                          "query_string": {
+                                            "allow_leading_wildcard": true,
+                                            "analyze_wildcard": true,
+                                            "default_field": "headline",
+                                            "query": "KALENDER*"
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "Italy UUUminusUUU Factors"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match_phrase": {
+                                            "headline": {
+                                              "query": "deutsche anleihen"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Hintergrund"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Gymnasium"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "match": {
+                                            "headline": {
+                                              "query": "Elternprotest"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "match_phrase": {
+                                      "plain_text_cjk": {
+                                        "query": "Clearstream Energy Services"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "match_phrase": {
+                                      "plain_text_cjk": {
+                                        "query": "Jacob AarupUUUminusUUUAndersen"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "match_phrase": {
+                                      "plain_text_cjk": {
+                                        "query": "Artikel wurde automatisch erstellt."
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "bool": {
+              "should": []
+            }
+          }
+        ]
+      }
+    },
+    "target_system": "INBOX",
+    "shape_id": 38823,
+    "is_relevant": true,
+    "relevance_control_required": false
+  }
+}

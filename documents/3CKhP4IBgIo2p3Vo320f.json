@@ -1,0 +1,36 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "should": {
+                        "terms": {
+                          "media.id": [
+                            "1520825"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "shape_id": 24116,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

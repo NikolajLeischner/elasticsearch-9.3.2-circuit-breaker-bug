@@ -1,0 +1,35 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "query_string": {
+                "fields": [
+                  "plain_text_std",
+                  "plain_text_cjk",
+                  "headline_std",
+                  "headline_cjk"
+                ],
+                "query": "(((Corona* OR Covid) AND Impf*) AND Zulass*) AND (\"Europäische Union\" OR EU OR EMA OR Deutschland OR Paul-Ehrlich-Institut)"
+              }
+            },
+            {
+              "bool": {
+                "should": []
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "shape_id": 11628,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

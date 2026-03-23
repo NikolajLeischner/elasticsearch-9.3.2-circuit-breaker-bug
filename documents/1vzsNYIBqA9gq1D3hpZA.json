@@ -1,0 +1,1745 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "bool": {
+                "minimum_should_match": 1,
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "BSKYB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "BskyB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "REDACTEDB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "Sky Q"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "span_near": {
+                                  "clauses": [
+                                    {
+                                      "span_term": {
+                                        "plain_text_std": "sky"
+                                      }
+                                    },
+                                    {
+                                      "span_or": {
+                                        "clauses": [
+                                          {
+                                            "span_term": {
+                                              "plain_text_std": "tv"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_std": "television"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_std": "broadband"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_std": "network"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_std": "coverage"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_std": "internet"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ],
+                                  "in_order": false,
+                                  "slop": 25
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "Big Sky"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "best on demand TV to watch"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "how can I follow live"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "how to watch"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "author": {
+                                          "query": "Jamie Carragher"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "Jamie Carragher"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "live score"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "my analysis on Sky TV"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "Sky Bet"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "Sky Italia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_near": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "sky"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "news"
+                                                  }
+                                                }
+                                              ],
+                                              "in_order": false,
+                                              "slop": 0
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_std": "talked"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_std": "to"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_std": "statement"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_std": "on"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_std": "live"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_std": "coverage"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "told"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "Sky News Arabia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "Sky News Australia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_near": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "sky"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "sports"
+                                                  }
+                                                }
+                                              ],
+                                              "in_order": false,
+                                              "slop": 0
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "action*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "f1*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "golf*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "lions"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "main"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "event*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "pundit*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "told"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "television star"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "TV Tonight"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match": {
+                                        "plain_text_std": {
+                                          "query": "UFO"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match": {
+                                        "plain_text_std": {
+                                          "query": "UFC"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "What’s on TV and radio"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "BSKYB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "BskyB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "REDACTEDB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "Sky Q"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "span_near": {
+                                  "clauses": [
+                                    {
+                                      "span_term": {
+                                        "headline_std": "sky"
+                                      }
+                                    },
+                                    {
+                                      "span_or": {
+                                        "clauses": [
+                                          {
+                                            "span_term": {
+                                              "headline_std": "tv"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_std": "television"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_std": "broadband"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_std": "network"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_std": "coverage"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_std": "internet"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ],
+                                  "in_order": false,
+                                  "slop": 25
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "Big Sky"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "best on demand TV to watch"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "how can I follow live"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "how to watch"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "author": {
+                                          "query": "Jamie Carragher"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "Jamie Carragher"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "live score"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "my analysis on Sky TV"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "Sky Bet"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "Sky Italia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_near": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "sky"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "news"
+                                                  }
+                                                }
+                                              ],
+                                              "in_order": false,
+                                              "slop": 0
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "headline_std": "talked"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "headline_std": "to"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "headline_std": "statement"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "headline_std": "on"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "headline_std": "live"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "headline_std": "coverage"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "told"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "Sky News Arabia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "Sky News Australia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_near": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "sky"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "sports"
+                                                  }
+                                                }
+                                              ],
+                                              "in_order": false,
+                                              "slop": 0
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "action*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "f1*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "golf*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "lions"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "main"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "event*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "pundit*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "told"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "television star"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "TV Tonight"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match": {
+                                        "headline_std": {
+                                          "query": "UFO"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match": {
+                                        "headline_std": {
+                                          "query": "UFC"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "What’s on TV and radio"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "BSKYB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "BskyB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "REDACTEDB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "Sky Q"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "span_near": {
+                                  "clauses": [
+                                    {
+                                      "span_term": {
+                                        "plain_text_cjk": "sky"
+                                      }
+                                    },
+                                    {
+                                      "span_or": {
+                                        "clauses": [
+                                          {
+                                            "span_term": {
+                                              "plain_text_cjk": "tv"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_cjk": "television"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_cjk": "broadband"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_cjk": "network"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_cjk": "coverage"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "plain_text_cjk": "internet"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ],
+                                  "in_order": false,
+                                  "slop": 25
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "Big Sky"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "best on demand TV to watch"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "how can I follow live"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "how to watch"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "author": {
+                                          "query": "Jamie Carragher"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "Jamie Carragher"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "live score"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "my analysis on Sky TV"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "Sky Bet"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "Sky Italia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_near": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "sky"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "news"
+                                                  }
+                                                }
+                                              ],
+                                              "in_order": false,
+                                              "slop": 0
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_cjk": "talked"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_cjk": "to"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_cjk": "statement"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_cjk": "on"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_cjk": "live"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_cjk": "coverage"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "told"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "Sky News Arabia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "Sky News Australia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_near": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "sky"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "sports"
+                                                  }
+                                                }
+                                              ],
+                                              "in_order": false,
+                                              "slop": 0
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "action*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "f1*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "golf*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "lions"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "main"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "event*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "pundit*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "told"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "television star"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "TV Tonight"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match": {
+                                        "plain_text_cjk": {
+                                          "query": "UFO"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match": {
+                                        "plain_text_cjk": {
+                                          "query": "UFC"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "What’s on TV and radio"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "BSKYB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "BskyB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "REDACTEDB"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "Sky Q"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "span_near": {
+                                  "clauses": [
+                                    {
+                                      "span_term": {
+                                        "headline_cjk": "sky"
+                                      }
+                                    },
+                                    {
+                                      "span_or": {
+                                        "clauses": [
+                                          {
+                                            "span_term": {
+                                              "headline_cjk": "tv"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_cjk": "television"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_cjk": "broadband"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_cjk": "network"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_cjk": "coverage"
+                                            }
+                                          },
+                                          {
+                                            "span_term": {
+                                              "headline_cjk": "internet"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ],
+                                  "in_order": false,
+                                  "slop": 25
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "Big Sky"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "best on demand TV to watch"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "how can I follow live"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "how to watch"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "author": {
+                                          "query": "Jamie Carragher"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "Jamie Carragher"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "live score"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "my analysis on Sky TV"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "Sky Bet"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "Sky Italia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_near": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "sky"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "news"
+                                                  }
+                                                }
+                                              ],
+                                              "in_order": false,
+                                              "slop": 0
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "headline_cjk": "talked"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "headline_cjk": "to"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "headline_cjk": "statement"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "headline_cjk": "on"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "headline_cjk": "live"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "headline_cjk": "coverage"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "told"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "Sky News Arabia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "Sky News Australia"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_near": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "sky"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "sports"
+                                                  }
+                                                }
+                                              ],
+                                              "in_order": false,
+                                              "slop": 0
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "action*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "f1*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "golf*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "lions"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "main"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "event*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "pundit*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "told"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "television star"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "TV Tonight"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match": {
+                                        "headline_cjk": {
+                                          "query": "UFO"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match": {
+                                        "headline_cjk": {
+                                          "query": "UFC"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "What’s on TV and radio"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "country": [
+                                  "GB"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "shape_id": 15199,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

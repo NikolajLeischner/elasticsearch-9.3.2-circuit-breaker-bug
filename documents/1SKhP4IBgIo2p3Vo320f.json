@@ -1,0 +1,44 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "supplier.id": [
+                                  "REDACTED"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "order_subject_id": 8547,
+      "subject_area_id": "40264",
+      "shape_id": 20883,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

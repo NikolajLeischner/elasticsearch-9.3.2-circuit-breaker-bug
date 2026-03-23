@@ -1,0 +1,54 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "query_string": {
+                "fields": [
+                  "plain_text_std",
+                  "plain_text_cjk",
+                  "headline_std",
+                  "headline_cjk"
+                ],
+                "query": "external_search_ids:\"REDACTED\""
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "supplier.id": [
+                                  ""
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "SHAPE",
+      "order_subject_id": 8323,
+      "shape_id": 24159,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

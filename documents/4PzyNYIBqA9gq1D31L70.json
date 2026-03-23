@@ -1,0 +1,76 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "query_string": {
+                "fields": [
+                  "plain_text_std",
+                  "plain_text_cjk",
+                  "headline_std",
+                  "headline_cjk"
+                ],
+                "query": "(\"REDACTED REDACTED\" OR \"REDACTED REDACTED\" OR \"REDACTED REDACTED\" OR REDACTED OR REDACTED) AND supplier.id:REDACTED"
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "should": {
+                        "terms": {
+                          "media.id": [
+                            "29204",
+                            "9581",
+                            "12174",
+                            "12178",
+                            "96",
+                            "202",
+                            "273",
+                            "274",
+                            "354",
+                            "870",
+                            "1574",
+                            "58597"
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "supplier.id": [
+                                  "REDACTED"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "SHAPE",
+      "order_subject_id": 535,
+      "shape_id": 11548,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

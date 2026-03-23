@@ -1,0 +1,43 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "supplier.id": [
+                                  "REDACTED_REDACTEDAirlines"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "SHAPE",
+      "order_subject_id": "5660",
+      "shape_id": 10971,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

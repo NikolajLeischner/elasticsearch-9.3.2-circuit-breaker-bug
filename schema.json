@@ -1,0 +1,397 @@
+{
+  "settings": {
+    "number_of_shards": 4,
+    "number_of_replicas": 0,
+    "index.mapping.depth.limit": 100,
+    "index.mapping.total_fields.limit": 20000,
+    "index.highlight.max_analyzed_offset": 10000000,
+    "analysis": {
+      "analyzer": {
+        "exact_match_analyzer": {
+          "tokenizer": "whitespace_extended",
+          "filter": [
+            "lowercase",
+            "trailing_s_stemmer",
+            "braces_and_quotation",
+            "punctuation_at_end"
+          ],
+          "char_filter": [
+            "html_strip",
+            "umlaut_filter"
+          ]
+        },
+        "exact_match_analyzer_cs": {
+          "tokenizer": "whitespace_extended",
+          "filter": [
+            "braces_and_quotation",
+            "trailing_s_stemmer",
+            "punctuation_at_end"
+          ],
+          "char_filter": [
+            "html_strip",
+            "umlaut_filter"
+          ]
+        },
+        "cjk_analyzer": {
+          "tokenizer": "standard",
+          "filter": [
+            "trailing_s_stemmer",
+            "cjk_width",
+            "lowercase",
+            "cjk_bigram",
+            "cjk_stop_words_filter"
+          ],
+          "char_filter": [
+            "html_strip",
+            "special_char_filter"
+          ]
+        }
+      },
+      "tokenizer": {
+        "whitespace_extended": {
+          "type": "char_group",
+          "tokenize_on_chars": [
+            "whitespace",
+            "\n",
+            "\u00A0",
+            "\u2028",
+            "\u2029",
+            "\u202F",
+            "\u205F",
+            "\u0085",
+            "\u2000",
+            "\u2001",
+            "\u2002",
+            "\u2003",
+            "\u2004",
+            "\u2005",
+            "\u2006",
+            "\u2007",
+            "\u2008",
+            "\u2009",
+            "\u200A"
+          ]
+        }
+      },
+      "char_filter": {
+        "umlaut_filter": {
+          "type": "mapping",
+          "mappings": [
+            "o\u0308 => ö",
+            "a\u0308 => ä",
+            "u\u0308 => ü",
+            "O\u0308 => Ö",
+            "A\u0308 => Ä",
+            "U\u0308 => Ü"
+          ]
+        },
+        "special_char_filter": {
+          "type": "mapping",
+          "mappings": [
+            "@ => UUUatsignUUU",
+            "- => UUUminusUUU",
+            "+ => UUUplusUUU",
+            "& => UUUampersandUUU",
+            "| => UUUpipeUUU",
+            "_ => UUUunderscoreUUU",
+            "# => UUUnetUUU"
+          ]
+        }
+      },
+      "filter": {
+        "braces_and_quotation": {
+          "type": "pattern_replace",
+          "pattern": "^[‚‘‹〈《「“‘¿¡«(\"'„]|[‘’›〉》」»)\"'“’]$"
+        },
+        "punctuation_at_end": {
+          "type": "pattern_replace",
+          "pattern": "[.,:;!?]$"
+        },
+        "trailing_s_stemmer": {
+          "type": "stemmer",
+          "name": "possessive_english"
+        },
+        "cjk_stop_words_filter": {
+          "type": "stop",
+          "ignore_case": true,
+          "stopwords": [
+            "_cjk_"
+          ]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "_source": {
+      "enabled": "true"
+    },
+    "properties": {
+      "search_term": {
+        "properties": {
+          "query": {
+            "type": "percolator"
+          },
+          "user": {
+            "type": "keyword"
+          },
+          "active": {
+            "type": "boolean"
+          },
+          "is_relevant": {
+            "type": "boolean"
+          },
+          "relevance_control_required": {
+            "type": "boolean"
+          },
+          "name": {
+            "type": "text"
+          },
+          "order_subject_id": {
+            "type": "integer"
+          },
+          "subject_area_id": {
+            "type": "integer"
+          },
+          "shape_id": {
+            "type": "integer"
+          },
+          "target_system": {
+            "type": "keyword"
+          }
+        }
+      },
+      "id": {
+        "type": "keyword"
+      },
+      "unidoc_id": {
+        "type": "keyword"
+      },
+      "supplier_document_id": {
+        "type": "keyword"
+      },
+      "plain_text": {
+        "type": "text",
+        "index": false
+      },
+      "formatted_text": {
+        "type": "text",
+        "index": false
+      },
+      "linked_images": {
+        "properties": {
+          "caption": {
+            "type": "text",
+            "index": false
+          },
+          "url": {
+            "type": "text",
+            "index": false
+          },
+          "mime_type": {
+            "type": "text",
+            "index": false
+          }
+        }
+      },
+      "plain_text_std": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer"
+      },
+      "cs_plain_text": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer_cs"
+      },
+      "plain_text_cjk": {
+        "analyzer": "cjk_analyzer",
+        "type": "text"
+      },
+      "plain_text_ko": {
+        "analyzer": "cjk_analyzer",
+        "type": "text"
+      },
+      "plain_text_ja": {
+        "analyzer": "cjk_analyzer",
+        "type": "text"
+      },
+      "plain_text_zh": {
+        "analyzer": "cjk_analyzer",
+        "type": "text"
+      },
+      "headline": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer"
+      },
+      "cs_headline": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer_cs"
+      },
+      "headline_std": {
+        "analyzer": "exact_match_analyzer",
+        "type": "text"
+      },
+      "headline_cjk": {
+        "analyzer": "cjk_analyzer",
+        "type": "text"
+      },
+      "sub_headline": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer"
+      },
+      "cs_sub_headline": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer_cs"
+      },
+      "author": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer"
+      },
+      "cs_author": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer_cs"
+      },
+      "caption": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer"
+      },
+      "cs_caption": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer_cs"
+      },
+      "extra_text": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer"
+      },
+      "cs_extra_text": {
+        "type": "text",
+        "analyzer": "exact_match_analyzer_cs"
+      },
+      "published_at": {
+        "type": "date",
+        "format": "yyyy-MM-dd HH:mm:ss||yyyy-MM-dd||epoch_millis"
+      },
+      "processed_at": {
+        "type": "date",
+        "format": "yyyy-MM-dd HH:mm:ss||yyyy-MM-dd||epoch_millis"
+      },
+      "media": {
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword"
+              }
+            }
+          },
+          "composite_name": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword"
+              }
+            }
+          },
+          "subissue_name": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword"
+              }
+            }
+          },
+          "form": {
+            "type": "keyword"
+          },
+          "type": {
+            "type": "keyword"
+          },
+          "reach": {
+            "type": "integer"
+          },
+          "visits": {
+            "type": "integer"
+          },
+          "language": {
+            "type": "keyword"
+          },
+          "country": {
+            "type": "keyword"
+          }
+        }
+      },
+      "panels": {
+        "properties": {
+          "id": {
+            "type": "keyword"
+          },
+          "name": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword"
+              }
+            }
+          },
+          "composite_name": {
+            "type": "text",
+            "fields": {
+              "keyword": {
+                "type": "keyword"
+              }
+            }
+          }
+        }
+      },
+      "supplier": {
+        "properties": {
+          "id": {
+            "type": "keyword"
+          },
+          "id_shape": {
+            "type": "integer"
+          }
+        }
+      },
+      "language": {
+        "type": "keyword"
+      },
+      "country": {
+        "type": "keyword"
+      },
+      "deeplink": {
+        "type": "keyword"
+      },
+      "advertising_equivalent_value": {
+        "type": "float"
+      },
+      "advertising_equivalent_currency": {
+        "type": "keyword"
+      },
+      "tags": {
+        "type": "keyword"
+      },
+      "external_search_ids": {
+        "type": "keyword"
+      },
+      "talkwalker_tags_customer": {
+        "type": "keyword"
+      },
+      "pages": {
+        "type": "text"
+      },
+      "customer_specific_labels": {
+        "properties": {
+          "shape_id": {
+            "type": "integer"
+          },
+          "salesforce_id": {
+            "type": "keyword"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "query_string": {
+                "fields": [
+                  "plain_text_std",
+                  "plain_text_cjk",
+                  "headline_std",
+                  "headline_cjk"
+                ],
+                "query": "REDACTED OR REDACTED OR REDACTED* OR \"REDACTED\""
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "language": [
+                                  "de"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "media.type": [
+                                  "ONLINE_NEWS"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "supplier.id": [
+                                  "Moreover"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "country": [
+                                  "DE"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "SHAPE",
+      "order_subject_id": "5457",
+      "shape_id": 11420,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

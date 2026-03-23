@@ -1,0 +1,47 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "supplier.id": [
+                                  "MediaTrack"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "query_string": {
+                            "query": "panels.composite_name.keyword:(\"Basis Panel Print Top-Medien (ShpPanel_301)\")"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "shape_id": 15154,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "query_string": {
+                "fields": [
+                  "plain_text_std",
+                  "plain_text_cjk",
+                  "headline_std",
+                  "headline_cjk"
+                ],
+                "query": "REDACTED OR scholz OR Bundestagswahl OR \"REDACTED REDACTED\" OR Afghanistan OR Diesel OR REDACTED OR REDACTED OR REDACTED OR \"REDACTED\""
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "should": {
+                        "terms": {
+                          "media.id": [
+                            "30163",
+                            "570821",
+                            "1007368",
+                            "1084856",
+                            "1434502",
+                            "1106658",
+                            "30351",
+                            "30910",
+                            "30213",
+                            "1108958",
+                            "1435738",
+                            "1076666"
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "language": [
+                                  "it"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "supplier.id": [
+                                  "REDACTED",
+                                  "REDACTED",
+                                  "REDACTED",
+                                  "REDACTED",
+                                  "REDACTED",
+                                  "REDACTED"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "shape_id": 15237,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}

@@ -1,0 +1,802 @@
+{
+  "document": {
+    "search_term": {
+      "user": "kuno1",
+      "enabled": true,
+      "name": "",
+      "query": {
+        "bool": {
+          "must": [
+            {
+              "bool": {
+                "minimum_should_match": 1,
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "match": {
+                            "plain_text_std": {
+                              "query": "O2"
+                            }
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "O2 academy"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "at the O2"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "of the O2"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "O2 concepts"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "can get up to 6 free months of Disney+"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_std": {
+                                          "query": "REDACTED"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_term": {
+                                              "plain_text_std": "o2"
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "abc"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "academ*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "apollo"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "arena"
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_std": "city"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_std": "hall"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "co2"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "forum"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "h2o"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "hypoxia"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "institute"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "london"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "lung*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "ritz"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "stadium"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_std": "turbine"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "match": {
+                            "headline_std": {
+                              "query": "O2"
+                            }
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "O2 academy"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "at the O2"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "of the O2"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "O2 concepts"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "can get up to 6 free months of Disney+"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_std": {
+                                          "query": "REDACTED"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_term": {
+                                              "headline_std": "o2"
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "abc"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "academ*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "apollo"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "arena"
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "headline_std": "city"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "headline_std": "hall"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "co2"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "forum"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "h2o"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "hypoxia"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "institute"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "london"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_std": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "lung*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "ritz"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "stadium"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_std": "turbine"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "match": {
+                            "plain_text_cjk": {
+                              "query": "O2"
+                            }
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "O2 academy"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "at the O2"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "of the O2"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "O2 concepts"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "can get up to 6 free months of DisneyUUUplusUUU"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "plain_text_cjk": {
+                                          "query": "REDACTED"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_term": {
+                                              "plain_text_cjk": "o2"
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "abc"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "academ*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "apollo"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "arena"
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_cjk": "city"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "plain_text_cjk": "hall"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "co2"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "forum"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "h2o"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "hypoxia"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "institute"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "london"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "plain_text_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "lung*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "ritz"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "stadium"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "plain_text_cjk": "turbine"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "match": {
+                            "headline_cjk": {
+                              "query": "O2"
+                            }
+                          }
+                        },
+                        {
+                          "bool": {
+                            "must_not": [
+                              {
+                                "bool": {
+                                  "should": [
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "O2 academy"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "at the O2"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "of the O2"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "O2 concepts"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "can get up to 6 free months of DisneyUUUplusUUU"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "match_phrase": {
+                                        "headline_cjk": {
+                                          "query": "REDACTED"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "span_near": {
+                                        "clauses": [
+                                          {
+                                            "span_term": {
+                                              "headline_cjk": "o2"
+                                            }
+                                          },
+                                          {
+                                            "span_or": {
+                                              "clauses": [
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "abc"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "academ*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "apollo"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "arena"
+                                                  }
+                                                },
+                                                {
+                                                  "span_near": {
+                                                    "clauses": [
+                                                      {
+                                                        "span_term": {
+                                                          "headline_cjk": "city"
+                                                        }
+                                                      },
+                                                      {
+                                                        "span_term": {
+                                                          "headline_cjk": "hall"
+                                                        }
+                                                      }
+                                                    ],
+                                                    "in_order": false,
+                                                    "slop": 0
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "co2"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "forum"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "h2o"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "hypoxia"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "institute"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "london"
+                                                  }
+                                                },
+                                                {
+                                                  "span_multi": {
+                                                    "match": {
+                                                      "wildcard": {
+                                                        "headline_cjk": {
+                                                          "rewrite": "top_terms_1024",
+                                                          "value": "lung*"
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "ritz"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "stadium"
+                                                  }
+                                                },
+                                                {
+                                                  "span_term": {
+                                                    "headline_cjk": "turbine"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ],
+                                        "in_order": false,
+                                        "slop": 5
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "bool": {
+                            "should": {
+                              "terms": {
+                                "country": [
+                                  "GB",
+                                  "IE"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target_system": "INBOX",
+      "shape_id": 15202,
+      "is_relevant": true,
+      "relevance_control_required": false
+    }
+  }
+}
